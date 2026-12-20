@@ -1,0 +1,11 @@
+GIT
+git init
+git add .
+git commit -m ""
+git push origin master
+
+git status
+git branch
+git switch / git switch -c "nueva rama"
+git log --oneline
+git remote add origin https...
